@@ -1,0 +1,23 @@
+name = "bg-remover-api"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+# 部署配置
+# account_id = ""  # 取消注释并填入你的 Cloudflare Account ID
+
+# 环境变量（敏感信息用 secrets）
+# [vars]
+# REMOVEBG_API_KEY = ""  # 不要在这里写 API Key，用命令行设置
+
+# 开发环境
+# [env.development]
+# name = "bg-remover-api-dev"
+
+# 生产环境
+# [env.production]
+# name = "bg-remover-api"
+
+# 路由配置（可选）
+# [[routes]]
+# pattern = "api.yourdomain.com/*"
+# zone_name = "yourdomain.com"
